@@ -3,12 +3,8 @@
 require "yaml"
 require "csv"
 require "ykutils/treemanagera"
-# if RUBY_VERSION >= "1.8.7"
-#  require "ykutils/nkfutil19"
-# else
-#  require "ykutils/nkfutil"
-# end
-require "ykutils/nkfutil20"
+require "ykutils/nkfutil"
+require "ykutils/nkfutil19"
 require "ykutils/debugutils"
 
 module Ykutils
